@@ -115,3 +115,5 @@ Global-Superstore-Tableau-Dashboard
 - Mini Project 2 — Baskin Robbins Sales Dashboard (Power BI)
 - Mini Project 3 — Netflix Content Dashboard (Power BI)
 - Tableau Project — Global Superstore Sales Dashboard (Tableau) ← You are here
+
+  📄 Project Report: See Tableau_Superstore_Report.pdf
